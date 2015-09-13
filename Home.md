@@ -1,3 +1,4 @@
 Welcome to the stats607a-fall2015 wiki!
 
 1. Sep 9: [Introduction](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2000.ipynb)
+2. Sep 14: [Control Flow and Function Arguments](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2001.ipynb)
