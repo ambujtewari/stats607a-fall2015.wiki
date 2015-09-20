@@ -4,3 +4,4 @@ Welcome to the stats607a-fall2015 wiki!
 2. Sep 14: [Control Flow and Function Arguments](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2001.ipynb)
 3. Sep 16: [Data Structures](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2002.ipynb)
 4. Sep 21: [Standard Library](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2003.ipynb)
+5. Sep 23: [Numpy Basics](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2003.ipynb)
