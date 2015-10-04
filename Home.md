@@ -8,4 +8,4 @@ Welcome to the stats607a-fall2015 wiki!
 6. Sep 28: [More Numpy](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2005.ipynb)
 7. Sep 30: [Numpy Wrap-up](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2006.ipynb)
 8. Oct 5: [Scipy](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2007.ipynb)
-9. Sep 7: [Matplotlib](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2008.ipynb)
+9. Oct 7: [Matplotlib](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2008.ipynb)
