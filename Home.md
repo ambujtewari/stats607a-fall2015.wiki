@@ -9,3 +9,5 @@ Welcome to the stats607a-fall2015 wiki!
 7. Sep 30: [Numpy Wrap-up](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2006.ipynb)
 8. Oct 5: [Scipy](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2007.ipynb)
 9. Oct 7: [Matplotlib](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2008.ipynb)
+10. Oct 12: [Pandas Basics](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2009.ipynb)
+11. Oct 14: [Data Importing and Exporting in Pandas](http://nbviewer.ipython.org/github/ambujtewari/stats607a-fall2015/blob/master/Lecture%2010.ipynb)
